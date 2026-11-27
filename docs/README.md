@@ -63,9 +63,6 @@ curl -H "X-API-Key: ana-5b7e19c2a4d6" "http://localhost:8000/api/v1/alerts?limit
 ## Options
 
 * **Données PaySim réelles** : déposer le CSV Kaggle sous `data/paysim/paysim.csv` ; il remplace le simulateur.
-* **GPT-4o** : définir `OPENAI_API_KEY` dans `config/secrets.env`, puis `provider = openai` dans `config/config.ini`
-  et relancer `docker compose up -d` (prise en compte de la variable).
-* **Montée en charge Spark** : `docker compose up -d --scale spark-worker=2`.
 * Sans accès au modèle LLM, l'agent bascule automatiquement sur des gabarits validés (le pipeline va toujours au bout).
 
 Le compte rendu complet se trouve dans [`docs/COMPTE_RENDU.md`](COMPTE_RENDU.md), la procédure Gephi dans
